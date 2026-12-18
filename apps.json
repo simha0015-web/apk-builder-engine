@@ -26,11 +26,11 @@
   {
     "name": "Exhaust & RTU",
     "package_name": "com.exhaustandrtu.app",
-    "version": "1.0.1",
-    "version_code": 2,
+    "version": "1.0.2",
+    "version_code": 3,
     "source_type": "raw_html",
-    "apk_url": "https://github.com/simha0015-web/apk-builder-engine/releases/download/release-exhaust---rtu-v2/exhaust---rtu-debug.apk",
-    "aab_url": "https://github.com/simha0015-web/apk-builder-engine/releases/download/release-exhaust---rtu-v2/exhaust---rtu-release.aab",
+    "apk_url": "https://github.com/simha0015-web/apk-builder-engine/releases/download/release-exhaust---rtu-v3/exhaust---rtu-debug.apk",
+    "aab_url": "https://github.com/simha0015-web/apk-builder-engine/releases/download/release-exhaust---rtu-v3/exhaust---rtu-release.aab",
     "clients": [
       {
         "id": "C1001",
@@ -44,7 +44,7 @@
         "verified_at": "18/12/2026, 09:16:59"
       }
     ],
-    "updated_at": "2026-12-17T13:42:09.076Z"
+    "updated_at": "2026-12-18T03:53:41.490Z"
   },
   {
     "name": "My finance manager",
